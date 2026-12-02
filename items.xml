@@ -928500,9 +928500,29 @@
 <grants type="TRAIT" id="1879523445"/>
 <effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
 </item>
+<item key="1879523424" name="Bright-steel Corrupt Sword Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Reaver;Warleader;Blackarrow" description="key:621121030:54354734">
+<stats/>
+<grants type="TRAIT" id="1879523471"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
 <item key="1879523425" name="Corrupted Great Axe Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Reaver;Warleader;Blackarrow" description="key:621120983:54354734">
 <stats/>
 <grants type="TRAIT" id="1879523427"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879523426" name="Ghâsh-hai Thudding Mace Appearance (Off-hand)" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Reaver" description="key:621121034:54354734">
+<stats/>
+<grants type="TRAIT" id="1879523455"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879523429" name="Gundabad Shield Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Warleader" description="key:621120996:54354734">
+<stats/>
+<grants type="TRAIT" id="1879523461"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879523430" name="Haradrim Bow Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Blackarrow" description="key:621120986:54354734">
+<stats/>
+<grants type="TRAIT" id="1879523450"/>
 <effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
 </item>
 <item key="1879523435" name="Barkhuráni's Staff Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Defiler;Sorceress" description="key:621121036:54354734">
@@ -928540,6 +928560,11 @@
 <grants type="TRAIT" id="1879523417"/>
 <effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
 </item>
+<item key="1879523454" name="Translucent Staff Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Defiler;Sorceress" description="key:621121024:54354734">
+<stats/>
+<grants type="TRAIT" id="1879523439"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
 <item key="1879523458" name="Wight's Great Axe Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Reaver;Warleader;Blackarrow" description="key:621121004:54354734">
 <stats/>
 <grants type="TRAIT" id="1879523464"/>
@@ -928553,6 +928578,11 @@
 <item key="1879523463" name="Gundabad Captain's Bow Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Blackarrow" description="key:621121017:54354734">
 <stats/>
 <grants type="TRAIT" id="1879523440"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879523465" name="Uruk's Great Axe Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Reaver;Warleader;Blackarrow" description="key:621121033:54354734">
+<stats/>
+<grants type="TRAIT" id="1879523472"/>
 <effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
 </item>
 <item key="1879523466" name="Ásachal's Staff Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" requiredClass="Defiler;Sorceress" description="key:621120998:54354734">
@@ -932731,6 +932761,11 @@
 <grants type="TRAIT" id="1879526632"/>
 <effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
 </item>
+<item key="1879526656" name="Mordor Elite Sorceress Appearance" icon="1090531744-1090519043-1090531745" level="1" category="ITEM" class="57" unique="true" quality="RARE" requiredClass="Sorceress" description="key:621123859:54354734">
+<stats/>
+<grants type="TRAIT" id="1879526631"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
 <item key="1879526658" name="Legacy of Discord" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="173" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="UNCOMMON" requiredClass="Sorceress" description="key:621123855:54354734">
 <stats/>
 <grants type="TRAIT" id="1879506767"/>
@@ -933026,6 +933061,11 @@
 <item key="1879527800" name="March! Umbral Flame Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" description="key:621124746:54354734">
 <stats/>
 <grants type="TRAIT" id="1879527811"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879527805" name="March! Viscera Cloud Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" description="key:621124737:54354734">
+<stats/>
+<grants type="TRAIT" id="1879527801"/>
 <effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
 </item>
 <item key="1879527813" name="March! Gold Coin Appearance" icon="1090531744-1090519042-1090531745" level="1" category="ITEM" class="57" unique="true" quality="UNCOMMON" description="key:621124745:54354734">
@@ -942816,5 +942856,216 @@
 <effect type="ON_USE" id="1879480666" name="Fortifying Feast" spellcraft="570.0"/>
 <effect type="ON_USE" id="1879461221" name="Fortifying Food"/>
 <effect type="ON_USE" id="1879426330" name="DNT"/>
+</item>
+<item key="1879539612" name="Dreadsheen Gaurhoth Appearance" icon="1090531744-1090519043-1090531745" level="1" category="ITEM" class="57" unique="true" quality="RARE" requiredClass="Stalker" description="key:621134289:54354734">
+<stats/>
+<grants type="TRAIT" id="1879539622"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879539614" name="Master Warleader Appearance" icon="1090531744-1090519043-1090531745" level="1" category="ITEM" class="57" unique="true" quality="RARE" requiredClass="Warleader" description="key:621134292:54354734">
+<stats/>
+<grants type="TRAIT" id="1879539613"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879539616" name="Grey and Magenta Broodling Appearance" icon="1090531744-1090519043-1090531745" level="1" category="ITEM" class="57" unique="true" quality="RARE" requiredClass="Weaver" description="key:621134294:54354734">
+<stats/>
+<grants type="TRAIT" id="1879539615"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879539617" name="Lightly Armoured Cursed Berserker Appearance" icon="1090531744-1090519043-1090531745" level="1" category="ITEM" class="57" unique="true" quality="RARE" requiredClass="Reaver" description="key:621134297:54354734">
+<stats/>
+<grants type="TRAIT" id="1879539620"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879539621" name="Unarmoured Cursed Defiler Appearance" icon="1090531744-1090519043-1090531745" level="1" category="ITEM" class="57" unique="true" quality="RARE" requiredClass="Defiler" description="key:621134288:54354734">
+<stats/>
+<grants type="TRAIT" id="1879539618"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879539629" name="Title: Anguish-maker" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621134303:54354734">
+<stats/>
+</item>
+<item key="1879539630" name="Title: Subduer of Foes" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621134304:54354734">
+<stats/>
+</item>
+<item key="1879539631" name="Monster Player Reward Track - Appearance Choice Box - Season 9" pluralName="key:621134305:98907573" icon="1093172543-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" description="key:621134305:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="5.0"/>
+</item>
+<item key="1879539632" name="Master Blackarrow Appearance" icon="1090531744-1090519043-1090531745" level="1" category="ITEM" class="57" unique="true" quality="RARE" requiredClass="Blackarrow" description="key:621134306:54354734">
+<stats/>
+<grants type="TRAIT" id="1879539619"/>
+<effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
+</item>
+<item key="1879539634" name="Monster Player Reward Track - Cosmetic Choice Box - Season 9" pluralName="key:621134307:98907573" icon="1093172548-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" description="key:621134307:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="5.0"/>
+</item>
+<item key="1879539638" name="Title: Anguish-maker" pluralName="key:621134309:98907573" icon="1093081104-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" description="key:621134309:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539644" name="Brilliant Boots of Courtly Splendour" icon="1093188179-1091424691-1091947416" level="1" slot="FEET" category="ITEM" class="180" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539647" name="Dusky Mantle of Courtly Splendour" icon="1093188176-1091424691-1091947416" level="1" slot="SHOULDER" category="ITEM" class="181" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539648" name="Brilliant Crown of Courtly Splendour" icon="1093188169-1091424691-1091947416" level="1" slot="HEAD" category="ITEM" class="183" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539649" name="Brilliant Sleeve-caps of Courtly Splendour" icon="1093188167-1091424691-1091947416" level="1" slot="SHOULDER" category="ITEM" class="181" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539650" name="Dusky Jacket of Courtly Splendour" icon="1093188181-1091424691-1091947416" level="1" slot="CHEST" category="ITEM" class="182" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539651" name="Brilliant Mantle of Courtly Splendour" icon="1093188174-1091424691-1091947416" level="1" slot="SHOULDER" category="ITEM" class="181" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539652" name="Dusky Sleeve-caps of Courtly Splendour" icon="1093188178-1091424691-1091947416" level="1" slot="SHOULDER" category="ITEM" class="181" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539653" name="Brilliant Skirt of Courtly Splendour" icon="1093188166-1091424691-1091947416" level="1" slot="LEGS" category="ITEM" class="185" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539654" name="Brilliant Cloak of Courtly Splendour" icon="1093188185-1091424691-1091947416" level="1" slot="BACK" category="ITEM" class="97" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539655" name="Dusky Boots of Courtly Splendour" icon="1093188191-1091424691-1091947416" level="1" slot="FEET" category="ITEM" class="180" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539656" name="Dusky Skirt of Courtly Splendour" icon="1093188184-1091424691-1091947416" level="1" slot="LEGS" category="ITEM" class="185" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539657" name="Brilliant Jacket of Courtly Splendour" icon="1093188165-1091424691-1091947416" level="1" slot="CHEST" category="ITEM" class="182" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539658" name="Dusky Bases of Courtly Splendour" icon="1093188172-1091424691-1091947416" level="1" slot="LEGS" category="ITEM" class="185" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539659" name="Dusky Cloak of Courtly Splendour" icon="1093188186-1091424691-1091947416" level="1" slot="BACK" category="ITEM" class="97" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539660" name="Brilliant Hooded Cloak of Courtly Splendour" icon="1093188175-1091424691-1091947416" level="1" slot="BACK" category="ITEM" class="97" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539661" name="Dusky Leggings of Courtly Splendour" icon="1093188187-1091424691-1091947416" level="1" slot="LEGS" category="ITEM" class="185" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539662" name="Dusky Crown of Courtly Splendour" icon="1093188168-1091424691-1091947416" level="1" slot="HEAD" category="ITEM" class="183" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539663" name="Brilliant Leggings of Courtly Splendour" icon="1093188177-1091424691-1091947416" level="1" slot="LEGS" category="ITEM" class="185" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539664" name="Brilliant Gloves of Courtly Splendour" icon="1093188189-1091424691-1091947416" level="1" slot="HAND" category="ITEM" class="184" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539665" name="Brilliant Bases of Courtly Splendour" icon="1093188171-1091424691-1091947416" level="1" slot="LEGS" category="ITEM" class="185" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539668" name="Dusky Gloves of Courtly Splendour" icon="1093188190-1091424691-1091947416" level="1" slot="HAND" category="ITEM" class="184" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539669" name="Dusky Hooded Cloak of Courtly Splendour" icon="1093188182-1091424691-1091947416" level="1" slot="BACK" category="ITEM" class="97" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539671" name="Patron's Luxuriant Brilliant Wardrobe Cosmetics of Courtly Splendour" pluralName="key:621134347:98907573" icon="1091437770-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" quality="COMMON" description="key:621134347:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539672" name="Patron's Luxuriant Dusky Wardrobe Cosmetics of Courtly Splendour" pluralName="key:621134350:98907573" icon="1091437770-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" quality="COMMON" description="key:621134350:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539673" name="Patron's Simple Cosmetics Coffer of Courtly Splendour" pluralName="key:621134349:98907573" icon="1092430803-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" quality="COMMON" description="key:621134349:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539677" name="Patron's Simple Mithril Coffer of Courtly Splendour" pluralName="key:621134343:98907573" icon="1091437761-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134343:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539681" name="Patron's Enhanced Cosmetics Coffer of Courtly Splendour" pluralName="key:621134346:98907573" icon="1091437767-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" quality="COMMON" description="key:621134346:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539682" name="Patron's Luxuriant Cosmetics Coffer of Courtly Splendour" pluralName="key:621134344:98907573" icon="1091437770-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" quality="COMMON" description="key:621134344:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539685" name="Patron's Luxuriant Mithril Coffer of Courtly Splendour" pluralName="key:621134348:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134348:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539686" name="Patron's Enhanced Mithril Coffer of Courtly Splendour" pluralName="key:621134345:98907573" icon="1091437755-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134345:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539700" name="Tome of the Brilliant Dove of Courtly Splendour" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134364:54354734" valueTableId="1879049581">
+<stats/>
+<grants type="SKILL" id="1879539702"/>
+<effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
+</item>
+<item key="1879539704" name="Tome of the Dusky Dove of Courtly Splendour" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134368:54354734" valueTableId="1879049581">
+<stats/>
+<grants type="SKILL" id="1879539703"/>
+<effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
+</item>
+<item key="1879539705" name="Dusky Sword of Courtly Splendour" icon="1093188197-1091424691-1091947416" level="1" slot="EITHER_HAND" category="WEAPON" class="44" equipmentCategory="28" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581" dps="1.944" dpsTableId="1879049803" minDamage="2" maxDamage="2" damageType="COMMON" weaponType="ONE_HANDED_SWORD">
+<stats/>
+</item>
+<item key="1879539706" name="Brilliant Great Sword of Courtly Splendour" icon="1093188198-1091424691-1091947416" level="1" slot="MAIN_HAND" precludedSlots="OFF_HAND" category="WEAPON" class="44" equipmentCategory="3" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581" dps="2.592" dpsTableId="1879050472" minDamage="2" maxDamage="3" damageType="COMMON" weaponType="TWO_HANDED_SWORD">
+<stats/>
+</item>
+<item key="1879539707" name="Brilliant Sword of Courtly Splendour" icon="1093188196-1091424691-1091947416" level="1" slot="EITHER_HAND" category="WEAPON" class="44" equipmentCategory="28" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581" dps="1.944" dpsTableId="1879049803" minDamage="2" maxDamage="2" damageType="COMMON" weaponType="ONE_HANDED_SWORD">
+<stats/>
+</item>
+<item key="1879539708" name="Dusky Great Sword of Courtly Splendour" icon="1093188195-1091424691-1091947416" level="1" slot="MAIN_HAND" precludedSlots="OFF_HAND" category="WEAPON" class="44" equipmentCategory="3" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581" dps="2.592" dpsTableId="1879050472" minDamage="2" maxDamage="3" damageType="COMMON" weaponType="TWO_HANDED_SWORD">
+<stats/>
+</item>
+<item key="1879539709" name="Weapon Aura of Courtly Splendour" icon="1093188199-1090519044-1091947416" level="1" slot="AURA" category="ITEM" class="253" equipmentCategory="47" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" description="key:621134373:54354734" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539722" name="Brilliant Steed of Courtly Splendour" icon="1093188203-1090519041" level="1" category="ITEM" class="8" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" requiredTrait="1879051500" description="key:621134387:54354734" valueTableId="1879049581">
+<stats/>
+<grants type="SHORT_MOUNT" id="1879539721"/>
+<grants type="TALL_MOUNT" id="1879539710"/>
+</item>
+<item key="1879539723" name="Dusky Steed of Courtly Splendour" icon="1093188204-1090519041" level="1" category="ITEM" class="8" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" requiredTrait="1879051500" description="key:621134388:54354734" valueTableId="1879049581">
+<stats/>
+<grants type="SHORT_MOUNT" id="1879539713"/>
+<grants type="TALL_MOUNT" id="1879539720"/>
+</item>
+<item key="1879539726" name="Grant the Courtly Splendour Milestone Style Emote" icon="1090524181-1091591349-1090524182" level="1" category="ITEM" class="174" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134390:54354734" valueTableId="1879049581">
+<stats/>
+<grants type="EMOTE" id="1879539727"/>
+<effect type="ON_USE" id="1879539725" name="Promised Allies Milestone Style"/>
+</item>
+<item key="1879539750" name="Grant the Curtsy of Courtly Splendour Emote" icon="1090524181-1091591349-1090524182" level="1" category="ITEM" class="174" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134428:54354734" valueTableId="1879049581">
+<stats/>
+<grants type="EMOTE" id="1879539748"/>
+<effect type="ON_USE" id="1879539752" name="Curtsy of Courtly Splendour"/>
+</item>
+<item key="1879539753" name="Grant the Bow of Courtly Splendour Emote" icon="1090524181-1091591349-1090524182" level="1" category="ITEM" class="174" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134427:54354734" valueTableId="1879049581">
+<stats/>
+<grants type="EMOTE" id="1879539749"/>
+<effect type="ON_USE" id="1879539751" name="Bow of Courtly Splendour"/>
+</item>
+<item key="1879539902" name="Season of Anguish Free People Frame" icon="1090531744-1091591349-1090531745" level="1" category="ITEM" class="205" unique="true" quality="COMMON" description="key:621134566:54354734" valueTableId="1879049581">
+<stats/>
+<providesPortraitFrame code="119"/>
+</item>
+<item key="1879539903" name="Season of Anguish Frame" icon="1090531744-1091591349-1090531745" level="1" category="ITEM" class="205" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134565:54354734" valueTableId="1879049581">
+<stats/>
+<providesPortraitFrame code="118"/>
+</item>
+<item key="1879539931" name="Season of Anguish Portrait Frame" pluralName="key:621134595:98907573" icon="1093081098-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" description="key:621134595:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539934" name="Account Wide Season of Anguish Portrait Frame" icon="1090524181-1090519721-1090524181" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621134594:54354734" valueTableId="1879049581">
+<stats/>
 </item>
 </items>
