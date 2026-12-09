@@ -422593,7 +422593,7 @@
 <item key="1879233699" name="Snow-beast Boots" icon="1091696547-1091424691-1091947416" level="1" slot="FEET" category="ITEM" class="180" equipmentCategory="32" quality="COMMON" valueTableId="1879052135">
 <stats/>
 </item>
-<item key="1879233700" name="Spiral-horned Snow-beast Cloak" icon="1091696544-1091424691-1091947416" level="1" slot="BACK" category="ITEM" class="97" equipmentCategory="32" quality="COMMON" valueTableId="1879052135">
+<item key="1879233700" name="Spiral-horned Snow-beast Cloak" icon="1091696544-1091424691-1091947416" level="1" slot="BACK" category="ITEM" class="97" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879052135">
 <stats/>
 </item>
 <item key="1879233702" name="Horned Snow-beast Cloak" icon="1091696544-1091424691-1091947416" level="1" slot="BACK" category="ITEM" class="97" equipmentCategory="32" quality="COMMON" valueTableId="1879052135">
@@ -451739,7 +451739,7 @@
 <item key="1879259138" name="Fancy Wood Chest" category="ITEM" class="53">
 <stats/>
 </item>
-<item key="1879259140" name="Wintry Yule Cap" icon="1091782371-1091424691-1091947416" level="1" slot="HEAD" category="ITEM" class="183" equipmentCategory="32" quality="COMMON" valueTableId="1879052135">
+<item key="1879259140" name="Wintry Yule Cap" icon="1091782371-1091424691-1091947416" level="1" slot="HEAD" category="ITEM" class="183" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879052135">
 <stats/>
 </item>
 <item key="1879259150" name="Petrified Goat Dropping" icon="1091469420-1090519043-1091469418-1091782586" level="56" slot="POCKET" category="ITEM" class="49" equipmentCategory="2" binding="BIND_ON_ACQUIRE" durability="100" sturdiness="NORMAL" quality="RARE" description="key:620913788:54354734" valueTableId="1879052641">
@@ -822113,6 +822113,11 @@
 <grants type="SKILL" id="1879447373"/>
 <effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
 </item>
+<item key="1879447400" name="Tome of the Library Corgi" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621064674:54354734" valueTableId="1879101648">
+<stats/>
+<grants type="SKILL" id="1879447384"/>
+<effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
+</item>
 <item key="1879447401" name="Tome of the Blonde Corgi" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" quality="COMMON" description="key:621064665:54354734" valueTableId="1879101648">
 <stats/>
 <grants type="SKILL" id="1879447389"/>
@@ -895574,6 +895579,14 @@
 <stats/>
 <housingHooks categories="5,8,10,23"/>
 </item>
+<item key="1879499006" name="Footed Rustic Book-case" icon="1092998399-1091424047-1091947416" level="10" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101674">
+<stats/>
+<housingHooks categories="5,8,10,23"/>
+</item>
+<item key="1879499007" name="Rustic Book-case" icon="1092998400-1091424047-1091947416" level="10" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101674">
+<stats/>
+<housingHooks categories="5,8,10,23"/>
+</item>
 <item key="1879499010" name="Large Wall-mounted Gearbox" icon="1092998403-1091424047-1091947416" level="10" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101674">
 <stats/>
 <housingHooks categories="5,8,10,23"/>
@@ -926772,7 +926785,7 @@
 <stats/>
 <cooldown duration="1.0" channelID="114"/>
 </item>
-<item key="1879521188" name="Silver Housing Decorations of Yules Past - Selection Box" pluralName="key:621119391:98907573" icon="1091437773-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621119391:54354734" valueTableId="1879049581">
+<item key="1879521188" name="Silver Housing Decorations of Yules Past 2019-2024 - Selection Box" pluralName="key:621119391:98907573" icon="1091437773-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621119391:54354734" valueTableId="1879049581">
 <stats/>
 <cooldown duration="5.0"/>
 </item>
@@ -926780,7 +926793,7 @@
 <stats/>
 <cooldown duration="1.0" channelID="114"/>
 </item>
-<item key="1879521191" name="Silver Gift of Yules Past - Selection Box" pluralName="key:621119417:98907573" icon="1091437773-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621119417:54354734" valueTableId="1879049581">
+<item key="1879521191" name="Silver Gift of Yules Past 2019-2024 - Selection Box" pluralName="key:621119417:98907573" icon="1091437773-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621119417:54354734" valueTableId="1879049581">
 <stats/>
 <cooldown duration="5.0"/>
 </item>
@@ -926788,7 +926801,7 @@
 <stats/>
 <cooldown duration="5.0"/>
 </item>
-<item key="1879521198" name="Gold or Silver Gift of Yules Past - Selection Box" pluralName="key:621119403:98907573" icon="1091437770-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621119403:54354734" valueTableId="1879049581">
+<item key="1879521198" name="Gold or Silver Gift of Yules Past 2019-2024 - Selection Box" pluralName="key:621119403:98907573" icon="1091437770-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621119403:54354734" valueTableId="1879049581">
 <stats/>
 <cooldown duration="5.0"/>
 </item>
@@ -926796,7 +926809,7 @@
 <stats/>
 <cooldown duration="1.0" channelID="114"/>
 </item>
-<item key="1879521200" name="Gold Housing Decorations of Yules Past - Selection Box" pluralName="key:621119390:98907573" icon="1091437770-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621119390:54354734" valueTableId="1879049581">
+<item key="1879521200" name="Gold Housing Decorations of Yules Past 2019-2024 - Selection Box" pluralName="key:621119390:98907573" icon="1091437770-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621119390:54354734" valueTableId="1879049581">
 <stats/>
 <cooldown duration="5.0"/>
 </item>
@@ -928639,10 +928652,10 @@
 <stats/>
 <cooldown duration="1.0" channelID="114"/>
 </item>
-<item key="1879523595" name="Title: Bastion of the Light" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621121158:54354734">
+<item key="1879523595" name="Title: Bastion of the Light" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621121158:54354734">
 <stats/>
 </item>
-<item key="1879523596" name="Title: Servant of the Enemy" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621121159:54354734">
+<item key="1879523596" name="Title: Servant of the Enemy" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621121159:54354734">
 <stats/>
 </item>
 <item key="1879523700" name="The Farings of Kábuzar, Vol II" pluralName="key:621121256:98907573" icon="1090531737-1090519721-1090531738" level="1" category="ITEM" class="27" quality="COMMON" description="key:621121256:54354734" valueTableId="1879049280" stackMax="100">
@@ -932540,7 +932553,7 @@
 <stats/>
 <providesPortraitFrame code="110"/>
 </item>
-<item key="1879526212" name="Title: Herald of Destruction" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621123425:54354734">
+<item key="1879526212" name="Title: Herald of Destruction" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621123425:54354734">
 <stats/>
 </item>
 <item key="1879526213" name="Title: Herald of Destruction" pluralName="key:621123423:98907573" icon="1093081104-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" description="key:621123423:54354734" valueTableId="1879049581">
@@ -932551,7 +932564,7 @@
 <stats/>
 <cooldown duration="5.0"/>
 </item>
-<item key="1879526218" name="Title: Herald of Restoration" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621123432:54354734">
+<item key="1879526218" name="Title: Herald of Restoration" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621123432:54354734">
 <stats/>
 </item>
 <item key="1879526219" name="Season of Destruction Free People Frame" icon="1090531744-1091591349-1090531745" level="1" category="ITEM" class="205" unique="true" quality="COMMON" description="key:621123437:54354734" valueTableId="1879049581">
@@ -934225,10 +934238,10 @@
 <grants type="TRAIT" id="1879328827"/>
 <effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
 </item>
-<item key="1879529825" name="Title: The Malevolent" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621126568:54354734">
+<item key="1879529825" name="Title: The Malevolent" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621126568:54354734">
 <stats/>
 </item>
-<item key="1879529826" name="Title: The Benevolent" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621126566:54354734">
+<item key="1879529826" name="Title: The Benevolent" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621126566:54354734">
 <stats/>
 </item>
 <item key="1879529828" name="Floating Lantern Decoration - Selection Box" pluralName="key:621126573:98907573" icon="1092720885-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="RARE" description="key:621126573:54354734" valueTableId="1879049581">
@@ -941100,15 +941113,15 @@
 <stats/>
 <effect type="ON_USE" id="1879536798" name=".."/>
 </item>
-<item key="1879536841" name="Propspector's Rite of Purification" pluralName="key:621132104:98907573" icon="1091804714-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062818;16" description="key:621132104:54354734" valueTableId="1879146916">
+<item key="1879536841" name="Propspector's Rite of Purification" pluralName="key:621132104:98907573" icon="1091804728-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062818;16" description="key:621132104:54354734" valueTableId="1879146916">
 <stats/>
 <effect type="ON_USE" id="1879054945" name="GrantRecipeEffect"/>
 </item>
-<item key="1879536842" name="Farmer's Rite of Purification" pluralName="key:621132103:98907573" icon="1091804714-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062816;16" description="key:621132103:54354734" valueTableId="1879146916">
+<item key="1879536842" name="Farmer's Rite of Purification" pluralName="key:621132103:98907573" icon="1091804717-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062816;16" description="key:621132103:54354734" valueTableId="1879146916">
 <stats/>
 <effect type="ON_USE" id="1879054945" name="GrantRecipeEffect"/>
 </item>
-<item key="1879536843" name="Forester's Rite of Purification" pluralName="key:621132102:98907573" icon="1091804714-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062817;16" description="key:621132102:54354734" valueTableId="1879146916">
+<item key="1879536843" name="Forester's Rite of Purification" pluralName="key:621132102:98907573" icon="1091804719-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062817;16" description="key:621132102:54354734" valueTableId="1879146916">
 <stats/>
 <effect type="ON_USE" id="1879054945" name="GrantRecipeEffect"/>
 </item>
@@ -941152,15 +941165,15 @@
 <item key="1879537046" name="Heavy Wolf Chest" category="ITEM" class="164" requiredProfession="1879054946;16" description="key:621132268:54354734">
 <stats/>
 </item>
-<item key="1879537101" name="Brazier of Leaf Recipe" pluralName="key:621132307:98907573" icon="1091804714-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062816;16" description="key:621132307:54354734" valueTableId="1879146916">
+<item key="1879537101" name="Brazier of Leaf Recipe" pluralName="key:621132307:98907573" icon="1091804717-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062816;16" description="key:621132307:54354734" valueTableId="1879146916">
 <stats/>
 <effect type="ON_USE" id="1879054945" name="GrantRecipeEffect"/>
 </item>
-<item key="1879537102" name="Brazier of Ash Recipe" pluralName="key:621132308:98907573" icon="1091804714-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062817;16" description="key:621132308:54354734" valueTableId="1879146916">
+<item key="1879537102" name="Brazier of Ash Recipe" pluralName="key:621132308:98907573" icon="1091804719-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062817;16" description="key:621132308:54354734" valueTableId="1879146916">
 <stats/>
 <effect type="ON_USE" id="1879054945" name="GrantRecipeEffect"/>
 </item>
-<item key="1879537103" name="Brazier of Stone Recipe" pluralName="key:621132306:98907573" icon="1091804714-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062818;16" description="key:621132306:54354734" valueTableId="1879146916">
+<item key="1879537103" name="Brazier of Stone Recipe" pluralName="key:621132306:98907573" icon="1091804728-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062818;16" description="key:621132306:54354734" valueTableId="1879146916">
 <stats/>
 <effect type="ON_USE" id="1879054945" name="GrantRecipeEffect"/>
 </item>
@@ -941375,15 +941388,15 @@
 <item key="1879537519" name="Brazier of Leaf" pluralName="key:621132618:98907573" icon="1092494577-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621132618:54354734" valueTableId="1879049280">
 <stats/>
 </item>
-<item key="1879537521" name="Forester's Rite of Purification" pluralName="key:621132619:98907573" icon="1091804714-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BIND_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062817;16" description="key:621132619:54354734" valueTableId="1879146916">
+<item key="1879537521" name="Forester's Rite of Purification" pluralName="key:621132619:98907573" icon="1091804719-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BIND_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062817;16" description="key:621132619:54354734" valueTableId="1879146916">
 <stats/>
 <effect type="ON_USE" id="1879054945" name="GrantRecipeEffect"/>
 </item>
-<item key="1879537522" name="Farmer's Rite of Purification" pluralName="key:621132622:98907573" icon="1091804714-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BIND_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062816;16" description="key:621132622:54354734" valueTableId="1879146916">
+<item key="1879537522" name="Farmer's Rite of Purification" pluralName="key:621132622:98907573" icon="1091804717-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BIND_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062816;16" description="key:621132622:54354734" valueTableId="1879146916">
 <stats/>
 <effect type="ON_USE" id="1879054945" name="GrantRecipeEffect"/>
 </item>
-<item key="1879537524" name="Propspector's Rite of Purification" pluralName="key:621132621:98907573" icon="1091804714-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BIND_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062818;16" description="key:621132621:54354734" valueTableId="1879146916">
+<item key="1879537524" name="Propspector's Rite of Purification" pluralName="key:621132621:98907573" icon="1091804728-1090522692-1091947416" level="160" category="ITEM" class="300" binding="BIND_ON_ACQUIRE" quality="INCOMPARABLE" requiredProfession="1879062818;16" description="key:621132621:54354734" valueTableId="1879146916">
 <stats/>
 <effect type="ON_USE" id="1879054945" name="GrantRecipeEffect"/>
 </item>
@@ -941497,6 +941510,11 @@
 <grants type="SKILL" id="1879537861"/>
 <effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
 </item>
+<item key="1879537933" name="Tome of the Winter Fox" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621132995:54354734" valueTableId="1879101648">
+<stats/>
+<grants type="SKILL" id="1879537830"/>
+<effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
+</item>
 <item key="1879537936" name="Tome of the Primeval Oryx" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" quality="COMMON" description="key:621132980:54354734" valueTableId="1879101648">
 <stats/>
 <grants type="SKILL" id="1879537867"/>
@@ -941515,6 +941533,11 @@
 <item key="1879537944" name="Tome of the Obsidian Wulf-hund" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" quality="COMMON" description="key:621132991:54354734" valueTableId="1879101648">
 <stats/>
 <grants type="SKILL" id="1879537836"/>
+<effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
+</item>
+<item key="1879537945" name="Tome of the Dappled Brockhound" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" quality="COMMON" description="key:621132966:54354734" valueTableId="1879101648">
+<stats/>
+<grants type="SKILL" id="1879537849"/>
 <effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
 </item>
 <item key="1879537966" name="Bait the Enemy Reward" icon="1091655538-1090519043-1091655539" level="1" category="ITEM" class="50" binding="BIND_ON_ACQUIRE" quality="RARE">
@@ -942780,6 +942803,45 @@
 <item key="1879538631" name="Picturesque Staff" icon="1093185293-1091424691-1091947416" level="1" slot="MAIN_HAND" category="WEAPON" class="34" equipmentCategory="22" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" valueTableId="1879049280" dps="2.0995202" dpsTableId="1879049803" minDamage="2" maxDamage="2" damageType="COMMON" weaponType="STAFF">
 <stats/>
 </item>
+<item key="1879538636" name="Pork Rump with Cabbage and Gravy" pluralName="key:621133637:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133637:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538637" name="" pluralName="key:621133640:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133640:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538640" name="Bug Jar" pluralName="key:621133638:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133638:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538641" name="Crispy Taters" pluralName="key:621133641:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133641:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538642" name="Shire Cob-loaf" pluralName="key:621133648:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133648:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538643" name="Half Chicken Platter" pluralName="key:621133645:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133645:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538644" name="Cherry Hand Pies" pluralName="key:621133635:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133635:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538645" name="" pluralName="key:621133643:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133643:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538646" name="Bug-infested Food" pluralName="key:621133636:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133636:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538647" name="" pluralName="key:621133639:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133639:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538648" name="" pluralName="key:621133647:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133647:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538649" name="Roasted Asparagus with Boiled Eggs" pluralName="key:621133642:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133642:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538650" name="Box of Party Gifts" pluralName="key:621133649:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133649:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
 <item key="1879538651" name="Haldo's Frame" icon="1090531744-1091591349-1090531745" level="1" category="ITEM" class="205" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621133650:54354734" valueTableId="1879049581">
 <stats/>
 <providesPortraitFrame code="117"/>
@@ -942796,6 +942858,29 @@
 <stats/>
 <providesPortraitFrame code="115"/>
 </item>
+<item key="1879538660" name="Hardy Branch" pluralName="key:621133661:98907573" icon="1090553094-1090519721-1090553095" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" quality="COMMON" description="key:621133661:54354734" valueTableId="1879049280" stackMax="10">
+<stats/>
+</item>
+<item key="1879538661" name="Crate of Banners" icon="1092830582-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133664:54354734" valueTableId="1879049280" stackMax="100">
+<stats/>
+</item>
+<item key="1879538662" name="Crate of Yule Logs" icon="1092830582-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133663:54354734" valueTableId="1879049280" stackMax="100">
+<stats/>
+</item>
+<item key="1879538663" name="Crate of Wreaths" icon="1092830582-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133660:54354734" valueTableId="1879049280" stackMax="100">
+<stats/>
+</item>
+<item key="1879538664" name="Party Invitation" pluralName="key:621133662:98907573" icon="1090524181-1090519721-1090524182" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" quality="COMMON" description="key:621133662:54354734" valueTableId="1879049280" stackMax="50">
+<stats/>
+</item>
+<item key="1879538665" name="Crate of Potted Trees" icon="1092830582-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133659:54354734" valueTableId="1879049280" stackMax="100">
+<stats/>
+</item>
+<item key="1879538666" name="Candied Nuts" pluralName="key:621133665:98907573" icon="1093185310-1090522692" level="5" category="ITEM" class="55" quality="COMMON" description="key:621133665:54354734" valueTableId="1879049656" stackMax="50">
+<stats/>
+<cooldown duration="30.0"/>
+<effect type="ON_USE" id="1879205580" name="Cooked Food"/>
+</item>
 <item key="1879538696" name="Scorched Collection of Bones" icon="1093185352-1091424047-1091947416" level="2" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101674">
 <stats/>
 <housingHooks categories="5,10,23"/>
@@ -942807,6 +942892,9 @@
 <item key="1879538698" name="Large Scorched Collection of Bones" icon="1093185350-1091424047-1091947416" level="2" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101674">
 <stats/>
 <housingHooks categories="5,10,23"/>
+</item>
+<item key="1879538726" name="Door" icon="0-1090519041" category="ITEM" class="53">
+<stats/>
 </item>
 <item key="1879538727" name="Small Happy Khemozêl Statue" icon="1093174649-1091424047-1091947416" level="1" category="ITEM" class="87" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101674">
 <stats/>
@@ -942850,6 +942938,19 @@
 <stats/>
 <cooldown duration="1.0" channelID="114"/>
 </item>
+<item key="1879538775" name="Cherry Hand Pies" pluralName="key:621133755:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133755:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538776" name="Pork Rump with Cabbage and Gravy" pluralName="key:621133757:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133757:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538779" name="Roasted Asparagus with Boiled Eggs" pluralName="key:621133758:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133758:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+</item>
+<item key="1879538780" name="Festive Drink" pluralName="key:621133759:98907573" icon="1090519728-1090519721" level="1" category="ITEM" class="27" quality="COMMON" description="key:621133759:54354734" valueTableId="1879049280" stackMax="5">
+<stats/>
+<effect type="ON_USE" id="1879049830" name="You are quite merry."/>
+</item>
 <item key="1879538792" name="Vibrant Khemozêl Banquet" icon="1092170109-1090519044" level="570" category="ITEM" class="173" quality="INCOMPARABLE" minLevel="151">
 <stats/>
 <effect type="ON_USE" id="1879479350" name="Fortifying Feast" spellcraft="570.0"/>
@@ -942882,10 +942983,10 @@
 <grants type="TRAIT" id="1879539618"/>
 <effect type="ON_USE" id="1879091322" name="GrantTraitEffect"/>
 </item>
-<item key="1879539629" name="Title: Anguish-maker" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621134303:54354734">
+<item key="1879539629" name="Title: Anguish-maker" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134303:54354734">
 <stats/>
 </item>
-<item key="1879539630" name="Title: Subduer of Foes" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621134304:54354734">
+<item key="1879539630" name="Title: Subduer of Foes" icon="1090531744-1090519041" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134304:54354734">
 <stats/>
 </item>
 <item key="1879539631" name="Monster Player Reward Track - Appearance Choice Box - Season 9" pluralName="key:621134305:98907573" icon="1093172543-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="INCOMPARABLE" description="key:621134305:54354734" valueTableId="1879049581">
@@ -942905,7 +943006,17 @@
 <stats/>
 <cooldown duration="1.0" channelID="114"/>
 </item>
+<item key="1879539643" name="Sugar-plum Hedgehog Carrying Pack" icon="1093188170-1091424691-1091947416" level="1" slot="BACK" category="ITEM" class="97" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134336:54354734" valueTableId="1879049581">
+<stats/>
+<effect type="ON_EQUIP" id="1879539670" name="DNT Hedgehog"/>
+</item>
 <item key="1879539644" name="Brilliant Boots of Courtly Splendour" icon="1093188179-1091424691-1091947416" level="1" slot="FEET" category="ITEM" class="180" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539645" name="Sugar-plum Tunic and Trousers" icon="1093188173-1091424691-1091947416" level="1" slot="CHEST" category="ITEM" class="182" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539646" name="Sugar-plum Pack" icon="1093188183-1091424691-1091947416" level="1" slot="BACK" category="ITEM" class="97" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
 <stats/>
 </item>
 <item key="1879539647" name="Dusky Mantle of Courtly Splendour" icon="1093188176-1091424691-1091947416" level="1" slot="SHOULDER" category="ITEM" class="181" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
@@ -942965,6 +943076,12 @@
 <item key="1879539665" name="Brilliant Bases of Courtly Splendour" icon="1093188171-1091424691-1091947416" level="1" slot="LEGS" category="ITEM" class="185" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
 <stats/>
 </item>
+<item key="1879539666" name="Sugar-plum Dress" icon="1093188180-1091424691-1091947416" level="1" slot="CHEST" category="ITEM" class="182" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
+<item key="1879539667" name="Sugar-plum Hat" icon="1093188188-1091424691-1091947416" level="1" slot="HEAD" category="ITEM" class="183" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
+<stats/>
+</item>
 <item key="1879539668" name="Dusky Gloves of Courtly Splendour" icon="1093188190-1091424691-1091947416" level="1" slot="HAND" category="ITEM" class="184" equipmentCategory="32" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879049581">
 <stats/>
 </item>
@@ -943008,6 +943125,11 @@
 <grants type="SKILL" id="1879539702"/>
 <effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
 </item>
+<item key="1879539701" name="Tome of the Sugar-plum Hedgehog" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" quality="COMMON" description="key:621134366:54354734" valueTableId="1879101648">
+<stats/>
+<grants type="SKILL" id="1879539699"/>
+<effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
+</item>
 <item key="1879539704" name="Tome of the Dusky Dove of Courtly Splendour" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134368:54354734" valueTableId="1879049581">
 <stats/>
 <grants type="SKILL" id="1879539703"/>
@@ -943038,6 +943160,12 @@
 <grants type="SHORT_MOUNT" id="1879539713"/>
 <grants type="TALL_MOUNT" id="1879539720"/>
 </item>
+<item key="1879539724" name="Sugar-plum Reindeer" icon="1093188205-1090519041" level="1" category="ITEM" class="8" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" requiredTrait="1879051500" description="key:621134386:54354734" valueTableId="1879049581">
+<stats/>
+<grants type="SHORT_MOUNT" id="1879539715"/>
+<grants type="TALL_MOUNT" id="1879539712"/>
+<effect type="ON_USE" id="1879161293" name="You receive a discount from mounts purchased from Éogar, son of Hadorgar"/>
+</item>
 <item key="1879539726" name="Grant the Courtly Splendour Milestone Style Emote" icon="1090524181-1091591349-1090524182" level="1" category="ITEM" class="174" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134390:54354734" valueTableId="1879049581">
 <stats/>
 <grants type="EMOTE" id="1879539727"/>
@@ -943053,6 +943181,43 @@
 <grants type="EMOTE" id="1879539749"/>
 <effect type="ON_USE" id="1879539751" name="Bow of Courtly Splendour"/>
 </item>
+<item key="1879539845" name="Winter Plum Arm Chair" icon="1093188523-1091424047-1091947416" level="1" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101673">
+<stats/>
+<housingHooks categories="5,10,23"/>
+</item>
+<item key="1879539846" name="Small Winter Plum Rug" icon="1093188524-1091424047-1091947416" level="1" category="ITEM" class="86" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101673">
+<stats/>
+<housingHooks categories="5,10,23,27,31"/>
+</item>
+<item key="1879539847" name="Winter Plum Couch" icon="1093188527-1091424047-1091947416" level="1" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101673">
+<stats/>
+<housingHooks categories="5,10,23"/>
+</item>
+<item key="1879539848" name="Winter Plum Gift Table" icon="1093188525-1091424047-1091947416" level="1" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101673">
+<stats/>
+<housingHooks categories="5,10,23"/>
+</item>
+<item key="1879539849" name="Winter Plum Wall Hanging" icon="1093188520-1091424047-1091947416" level="1" category="ITEM" class="88" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101673">
+<stats/>
+<housingHooks categories="5,8,23"/>
+</item>
+<item key="1879539850" name="Winter Plum Coffee Table" icon="1093188526-1091424047-1091947416" level="1" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101673">
+<stats/>
+<housingHooks categories="5,10,23"/>
+</item>
+<item key="1879539851" name="Large Winter Plum Rug" icon="1093188522-1091424047-1091947416" level="1" category="ITEM" class="86" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101673">
+<stats/>
+<housingHooks categories="5,10,23"/>
+</item>
+<item key="1879539852" name="Winter Plum Bench" icon="1093188521-1091424047-1091947416" level="1" category="ITEM" class="85" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" valueTableId="1879101673">
+<stats/>
+<housingHooks categories="5,10,23"/>
+</item>
+<item key="1879539856" name="Tome of the Miniature Reindeer" icon="1090531744-1090519041-1090531745" level="5" category="ITEM" class="186" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134523:54354734" valueTableId="1879101648">
+<stats/>
+<grants type="SKILL" id="1879539857"/>
+<effect type="ON_USE" id="1879090911" name="GrantSkillEffect"/>
+</item>
 <item key="1879539902" name="Season of Anguish Free People Frame" icon="1090531744-1091591349-1090531745" level="1" category="ITEM" class="205" unique="true" quality="COMMON" description="key:621134566:54354734" valueTableId="1879049581">
 <stats/>
 <providesPortraitFrame code="119"/>
@@ -943067,5 +943232,89 @@
 </item>
 <item key="1879539934" name="Account Wide Season of Anguish Portrait Frame" icon="1090524181-1090519721-1090524181" level="1" category="ITEM" class="27" binding="BIND_ON_ACQUIRE" unique="true" quality="COMMON" description="key:621134594:54354734" valueTableId="1879049581">
 <stats/>
+</item>
+<item key="1879539936" name="Sugar-plum Garments - Gift-wrapped Selection Box" pluralName="key:621134596:98907573" icon="1091437767-1091591349-1091947416" level="1" category="ITEM" class="27" quality="COMMON" description="key:621134596:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="5.0"/>
+</item>
+<item key="1879539938" name="Crafting Scroll + Silver Winter Gift: Rustic Book-case" pluralName="key:621134600:98907573" icon="1091437755-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134600:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539942" name="Rune + Gold Winter Gift: Winter Plum Wall Hanging" pluralName="key:621134612:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134612:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539943" name="Crafting Boost + Silver Winter Gift: Small Winter Plum Rug" pluralName="key:621134610:98907573" icon="1091437755-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134610:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539948" name="Crafting Scroll + Silver Winter Gift: Footed Rustic Book-case" pluralName="key:621134598:98907573" icon="1091437755-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134598:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539950" name="Medallions + Gold Winter Gift: Winter Plum Couch" pluralName="key:621134607:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134607:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539951" name="Silver Gift of Yules Past - Selection Box" pluralName="key:621134614:98907573" icon="1091437773-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134614:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="5.0"/>
+</item>
+<item key="1879539954" name="Power Potions + Gold Winter Gift: Large Winter Plum Rug" pluralName="key:621134601:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134601:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539957" name="Morale Potions + Gold Winter Gift: Winter Plum Gift Table" pluralName="key:621134611:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134611:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539958" name="Heritage Rune + Silver Winter Gift: Winter Fox Pet" pluralName="key:621134609:98907573" icon="1091437755-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134609:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539961" name="Bubble Potion + Gold or Silver Gift of Yules Past" pluralName="key:621134615:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134615:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539962" name="XP Boost + Silver Winter Gift: Winter Plum Coffee Table" pluralName="key:621134613:98907573" icon="1091437755-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134613:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539963" name="Gold Scraps + Gold Winter Gift: Winter Plum Arm Chair" pluralName="key:621134604:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134604:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539964" name="Enhancement Runes + Silver Gift of Yules Past" pluralName="key:621134603:98907573" icon="1091437755-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134603:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539965" name="Crystal Braziers of Yules Past" pluralName="key:621134599:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134599:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539968" name="Ingredient Packs + Gold Winter Gift: Miniature Reindeer Pet" pluralName="key:621134608:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134608:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539969" name="XP Boost + Silver Winter Gift: Library Corgi Pet" pluralName="key:621134606:98907573" icon="1091437755-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134606:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539970" name="Restoration Potion + Gold Winter Gift: Winter Plum Bench" pluralName="key:621134597:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134597:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539972" name="Gold or Silver Gift of Yules Past - Selection Box" pluralName="key:621134605:98907573" icon="1091437770-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134605:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="5.0"/>
+</item>
+<item key="1879539975" name="Scrolls + Gold Winter Gift: Hedgehog Carrying Pack" pluralName="key:621134602:98907573" icon="1091437758-1091591349-1091947416" level="1" category="ITEM" class="27" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134602:54354734" valueTableId="1879049581">
+<stats/>
+<cooldown duration="1.0" channelID="114"/>
+</item>
+<item key="1879539995" name="'Yule Party' Themes" icon="1091405451-1091424047-1091947416" level="30" category="ITEM" class="82" binding="BOUND_TO_ACCOUNT_ON_ACQUIRE" quality="COMMON" description="key:621134634:54354734" valueTableId="1879094316">
+<stats/>
+<housingHooks categories="9"/>
 </item>
 </items>
